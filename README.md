@@ -35,6 +35,7 @@ The first time the page opens, it loads a fictional cohort:
 - 130 students flagged for a meeting, shared between 8 senior staff
 - meetings booked from Monday 30 November to Friday 18 December 2026, with the first two weeks held (88 complete with plans, 8 missed) and the last week still to come
 - 14 above-and-beyond postcards issued
+- mock results already loaded, so **Review → Post intervention** shows the impact straight away (78 of the 88 students met improved)
 
 You start as Mrs H Thornley, one of the senior staff; pick anyone else under **Who are you?**
 
@@ -48,9 +49,9 @@ The inputs were run through the tool's own import, so they also work as sample f
 | Staff list.csv | Staff list |
 | Staff emails.txt | Staff emails |
 | Student class lists.xlsx | Student class lists |
-| Year 11 heatmap after mocks.xlsx | Year 11 heatmap again, to try **Review** |
+| Year 11 heatmap after mocks.xlsx | Year 11 heatmap again, after the mocks (already loaded in the demo) |
 
-Students who were met improve a little more in the after-mocks file, so the review has something to show. All names, emails and results are made up. To clear the demo, use **Start a new year** in Settings.
+In the after-mocks file, students who were met improve a little more than those who weren't. All names, emails and results are made up. To clear the demo, use **Start a new year** in Settings.
 
 ## Tech
 
